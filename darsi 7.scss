@@ -1,0 +1,98 @@
+$colors:(
+    surx: #ff0000,
+    sabz: #00ff26,
+    kabut: #0800ff,
+    zard: #d9ff00,
+    kabutcha: #00d5ff,
+    rozvi: #ff00bf,
+    siyoh: #000000,
+    safed: white,
+    lgrey: lightgrey
+);
+
+@each $key, $value in $colors{
+    .text-#{$key}{
+        color: $value;
+    }
+}
+
+
+
+
+@for $i from 1 through 100{
+    .w-#{$i}{
+        width: $i * 10px;
+    }
+
+    .h-#{$i}{
+        height: $i * 10px;
+    }
+
+    .p-#{$i}{
+        padding: $i * 10px;
+    }
+    .left-#{$i}{
+        margin-left: $i * 10px;
+    }
+    .top-#{$i}{
+       margin-top: $i * 10px;
+    }
+    .gap-#{$i}{
+      gap: $i * 10px;
+    }
+    .bor-#{$i}{
+      border-radius: $i * 10px;
+    }
+    .size-#{$i}{
+      font-size: $i * 10px;
+    }
+    .pleft-#{$i}{
+      padding-left: $i * 10px;
+    }
+    .ptop-#{$i}{
+      padding-top: $i * 10px;
+    }
+    .wedov-#{$i}{
+      box-shadow: $i * 10px;
+    }
+    
+
+}
+
+
+$displays:flex,grid,block;
+$justifies:content,row,column,space-between,space-around;
+$alime:center,align-items;
+@each $display in $displays {
+    .#{$display}{
+
+        display:$display;
+    }
+    }
+
+
+@each $justify in $justifies {
+    .#{$justify}{
+
+        justify-content:$justify;
+    }
+    }
+@each $alim in $alime {
+    .#{$alim}{
+
+        align-items:$alim;
+    }
+    }
+
+
+    @mixin btn-style($bg){
+    background-color: $bg;
+    padding: 10px;
+}
+.r{
+    @include btn-style(#F28B64)
+}
+
+.box5{
+    box-shadow: 0px 0px 10px black;
+}
